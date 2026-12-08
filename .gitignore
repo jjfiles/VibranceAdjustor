@@ -14,3 +14,7 @@ publish/
 # Local settings (keep userSettings.json as the shipped default)
 userSettingsLocal.json
 userSettingsTemplate.json
+
+# Run log written next to the exe
+*.log
+*.log.old
